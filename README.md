@@ -19,13 +19,15 @@
 
 ### Блок 2. Устройство и обучение современных LLM
 
-Архитектурный блок строится от ограничений базового Transformer: порядок токенов, стоимость attention, масштабирование модели. Затем отдельно разбираем выполнение модели и её обучение.
+Архитектурный блок строится от ограничений базового Transformer: порядок токенов, стоимость attention, масштабирование модели. Затем — как модель доучивают после предобучения: SFT, обучение на предпочтениях и reasoning-модели с проверяемыми наградами.
 
 | Дата | Занятие | Слайды | Ноутбуки | Комментарии |
 |:----:|:--------|:------:|:---------|:------------|
 | 21.10.2026 | [06. Архитектура LLM I: порядок токенов и устройство блока](lesson06_llm_architecture_1) | [Слайды](lesson06_llm_architecture_1/llm_architecture_1_slides.pdf) | [Собираем decoder с нуля](lesson06_llm_architecture_1/llm_architecture_1.ipynb) | |
 | 28.10.2026 | [07. Архитектура LLM II: почему attention дорогой](lesson07_llm_architecture_2) | [Слайды](lesson07_llm_architecture_2/llm_architecture_2_slides.pdf) | [KV-cache, GQA, MLA, SSM](lesson07_llm_architecture_2/llm_architecture_2.ipynb) | |
 | 11.11.2026 | [08. Архитектура LLM III: dense, MoE и взаимодействие моделей](lesson08_llm_architecture_3) | [Слайды](lesson08_llm_architecture_3/llm_architecture_3_slides.pdf) | [MoE, DeepSeek-V4, мосты, LoRA/QLoRA/DoRA](lesson08_llm_architecture_3/llm_architecture_3.ipynb) | |
+| 18.11.2026 | [09. Post-training I: instruction following и обучение по обратной связи](lesson09_10_posttraining#занятие-09-post-training-i) | [Слайды](lesson09_10_posttraining/posttraining_slides.pdf) | | Одна презентация на занятия 09 и 10 |
+| 25.11.2026 | [10. Post-training II: reasoning models и проверяемые награды](lesson09_10_posttraining#занятие-10-post-training-ii) | [Слайды](lesson09_10_posttraining/posttraining_slides.pdf) | | [DeepSeek-R1](https://arxiv.org/abs/2501.12948) |
 
 Подробное описание каждого занятия, Colab-ссылки и материалы для дополнительного чтения — в README внутри папки занятия.
 
