@@ -25,6 +25,7 @@
 |:----:|:--------|:------:|:---------|:------------|
 | 21.10.2026 | [06. Архитектура LLM I: порядок токенов и устройство блока](lesson06_llm_architecture_1) | [Слайды](lesson06_llm_architecture_1/llm_architecture_1_slides.pdf) | [Собираем decoder с нуля](lesson06_llm_architecture_1/llm_architecture_1.ipynb) | |
 | 28.10.2026 | [07. Архитектура LLM II: почему attention дорогой](lesson07_llm_architecture_2) | [Слайды](lesson07_llm_architecture_2/llm_architecture_2_slides.pdf) | [KV-cache, GQA, MLA, SSM](lesson07_llm_architecture_2/llm_architecture_2.ipynb) | |
+| 11.11.2026 | [08. Архитектура LLM III: dense, MoE и взаимодействие моделей](lesson08_llm_architecture_3) | [Слайды](lesson08_llm_architecture_3/llm_architecture_3_slides.pdf) | [MoE, DeepSeek-V4, мосты, LoRA/QLoRA/DoRA](lesson08_llm_architecture_3/llm_architecture_3.ipynb) | |
 
 Подробное описание каждого занятия, Colab-ссылки и материалы для дополнительного чтения — в README внутри папки занятия.
 
@@ -45,7 +46,7 @@
 | 04. RAG | `MISTRAL_API_KEY` | [Mistral AI](https://console.mistral.ai/) |
 | 05. Evals | `POLZA_API_KEY` | [Polza.ai](https://polza.ai/) (OpenAI-совместимый API) |
 
-Ноутбуки по архитектуре (06, 07) работают на CPU и не требуют ни GPU, ни ключей.
+Ноутбуки по архитектуре (06–08) работают на CPU и не требуют ни GPU, ни ключей.
 
 ## Что нужно знать заранее
 

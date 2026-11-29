@@ -1,5 +1,6 @@
 # Материалы для преподавателей: не публикуются
 _private/
+Claude outputs/
 
 # Jupyter
 .ipynb_checkpoints/
