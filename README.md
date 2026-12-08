@@ -2,7 +2,7 @@
 
 Курс girafe-ai по большим языковым моделям. МФТИ, осень 2026.
 
-Как LLM превращает текст в следующий токен, как с ней работать через промпты и API, как строить и оценивать RAG-системы и почему современные архитектуры устроены именно так.
+Как LLM превращает текст в следующий токен, как с ней работать через промпты и API, как строить и оценивать RAG-системы, почему современные архитектуры устроены именно так и как из модели и инструментов собрать агента.
 
 ## Занятия и материалы
 
@@ -29,6 +29,14 @@
 | 18.11.2026 | [09. Post-training I: instruction following и обучение по обратной связи](lesson09_10_posttraining#занятие-09-post-training-i) | [Слайды](lesson09_10_posttraining/posttraining_slides.pdf) | | Одна презентация на занятия 09 и 10 |
 | 25.11.2026 | [10. Post-training II: reasoning models и проверяемые награды](lesson09_10_posttraining#занятие-10-post-training-ii) | [Слайды](lesson09_10_posttraining/posttraining_slides.pdf) | | [DeepSeek-R1](https://arxiv.org/abs/2501.12948) |
 
+### Блок 3. От инструментов к агентным системам
+
+Как модель получает инструменты и становится агентом: формат вызова, агентный цикл, подключение внешних инструментов и ограничения, без которых такую систему нельзя выпускать к данным.
+
+| Дата | Занятие | Слайды | Ноутбуки | Комментарии |
+|:----:|:--------|:------:|:---------|:------------|
+| 02.12.2026 | [11. От tool call до агента: function calling, agent loop, MCP и Skills](lesson11_tools_and_agents) | [Слайды](lesson11_tools_and_agents/tools_and_agents_slides.pdf) | [Агент с нуля на открытой модели](lesson11_tools_and_agents/tools_and_agents.ipynb) | API-ключ не нужен |
+
 Подробное описание каждого занятия, Colab-ссылки и материалы для дополнительного чтения — в README внутри папки занятия.
 
 ## Домашние задания
@@ -36,6 +44,8 @@
 | № | Задание | Тема | Дедлайн |
 |:-:|:--------|:-----|:-------:|
 | 1 | [Доказательный RAG по ТФКП](homeworks/hw01_rag_tfkp) | RAG, retrieval, evals, отказы | см. объявление |
+| 3 | [LoRA: учим маленькую модель вызывать инструменты](homeworks/hw03_lora_tools) | LoRA, QLoRA, DoRA, function calling | см. объявление |
+| 4 | [DPO и GRPO: дообучение с верифицируемой наградой](homeworks/hw04_dpo_grpo) | DPO, GRPO, награда по правильному ответу | см. объявление |
 
 ## Как запускать ноутбуки
 
@@ -48,7 +58,7 @@
 | 04. RAG | `MISTRAL_API_KEY` | [Mistral AI](https://console.mistral.ai/) |
 | 05. Evals | `POLZA_API_KEY` | [Polza.ai](https://polza.ai/) (OpenAI-совместимый API) |
 
-Ноутбуки по архитектуре (06–08) работают на CPU и не требуют ни GPU, ни ключей.
+Ноутбуки по архитектуре (06–08) работают на CPU и не требуют ни GPU, ни ключей. Ноутбуку занятия 11 ключи тоже не нужны: он скачивает открытую модель с Hugging Face и запускает её локально, для этого желателен GPU (в Colab — T4).
 
 ## Что нужно знать заранее
 
@@ -68,7 +78,7 @@ homeworks/hwNN_<тема>/ условия домашних заданий и д�
 
 Материалы курса распространяются по лицензии [MIT](LICENSE).
 
-Сторонние материалы принадлежат своим авторам и распространяются на их условиях: примеры документов из репозитория [LangChain](https://github.com/langchain-ai/langchain) в `lesson04_rag/part2_components/`, датасет [MuSiQue](https://github.com/StonyBrookNLP/musique) (CC BY 4.0), учебник В. В. Горяйнова и Е. С. Половинкина «Лекции по ТФКП», по которому составлено ДЗ 1.
+Сторонние материалы принадлежат своим авторам и распространяются на их условиях: примеры документов из репозитория [LangChain](https://github.com/langchain-ai/langchain) в `lesson04_rag/part2_components/`, датасет [MuSiQue](https://github.com/StonyBrookNLP/musique) (CC BY 4.0), учебник В. В. Горяйнова и Е. С. Половинкина «Лекции по ТФКП», по которому составлено ДЗ 1. Данные ДЗ 3 собраны из набора [xlam-function-calling-60k](https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k) (Salesforce, CC BY 4.0), данные ДЗ 4 из [GSM8K](https://github.com/openai/grade-school-math) (OpenAI, MIT).
 
 ## Авторы курса
 
